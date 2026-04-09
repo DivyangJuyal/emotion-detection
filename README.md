@@ -30,12 +30,8 @@ A machine learning-based computer vision project that detects human emotions in 
 ```
 emotion-detection/
 │
-├── data/                 # Original dataset
-├── data_reduced/         # Reduced & balanced dataset
-├── emotion_model.pkl     # Trained SVM model
-├── scaler.pkl            # Feature scaler
-├── train.py              # Training pipeline
-├── realtime.py           # Real-time webcam detection
+├── data/                 # Original datase       
+├── emotion_model.py     # Trained SVM model
 └── README.md
 ```
 
@@ -90,20 +86,14 @@ pip install opencv-python numpy scikit-learn scikit-image joblib
 ### 3. Train the model
 
 ```bash
-python train.py
-```
-
-### 4. Run real-time detection
-
-```bash
-python realtime.py
+python emotion_detection.py
 ```
 
 ---
 
 ## 📈 Results
 
-* Accuracy: **~75%**
+* Accuracy: **~82%**
 * Improved from initial ~40% through:
 
   * Face detection
