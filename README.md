@@ -32,6 +32,7 @@ emotion-detection/
 │
 ├── data/                 # Original datase       
 ├── emotion_model.py     # Trained SVM model
+├── requirements.txt
 └── README.md
 ```
 
