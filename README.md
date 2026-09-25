@@ -10,7 +10,7 @@ A machine learning-based computer vision project that detects human emotions in 
 * 🧠 Machine Learning pipeline (HOG + SVM)
 * 😊 Supports multiple emotions (e.g., happy, sad, angry, neutral)
 * ⚡ Optimized dataset preprocessing and augmentation
-* 📊 Achieved ~75% accuracy on test data
+* 📊 Achieved ~82% accuracy on test data
 * 💾 Model persistence using joblib
 
 ---
